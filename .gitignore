@@ -1,4 +1,7 @@
-.idea/
-out/
-*.iml
 *.class
+out/
+bin/
+build/
+.idea/
+*.iml
+.DS_Store
